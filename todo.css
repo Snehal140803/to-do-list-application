@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main App */
+.app {
+    background: #fff;
+    width: 380px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 22px;
+}
+
+/* Dark mode button */
+.dark-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Input section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background: #4a47a3;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+/* Task item */
+li {
+    background: #f1f3f5;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+/* Task text */
+li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+/* Completed */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Buttons inside list */
+li button {
+    margin-left: 5px;
+    background: #dc3545;
+    padding: 5px 8px;
+}
+
+li button:first-of-type {
+    background: #ffc107;
+}
+
+/* Clear button */
+.clear-btn {
+    margin-top: 15px;
+    width: 100%;
+    background: #6c757d;
+}
+
+/* Dark Mode */
+.dark {
+    background: #121212;
+}
+
+.dark .app {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark input {
+    background: #333;
+    color: white;
+    border: none;
+}
+
+.dark li {
+    background: #2c2c2c;
+}
